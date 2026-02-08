@@ -1,7 +1,7 @@
 import time
 import requests
 import json
-from sre_brain import sre_brain # Ensure your LangGraph app is exported as 'sre_brain'
+from sre_brain_langgraph import sre_brain # Ensure your LangGraph app is exported as 'sre_brain'
 from langchain_google_genai import ChatGoogleGenerativeAI
 
 # --- CONFIGURATION ---
@@ -12,7 +12,6 @@ PROMETHEUS_URL = "http://localhost:9090"
 judge_llm = ChatGoogleGenerativeAI(model="gemini-1.5-pro", temperature=0)
 
 # --- SCENARIOS ---
-# These match the endpoints and logic in your app.py
 SCENARIOS = [
     {
         "id": "clog",
