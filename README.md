@@ -1,6 +1,6 @@
 # Autonomous SRE Agent: Multi-Agent Remediation System
 
-An intelligent Site Reliability Engineering (SRE) agent built with **LangGraph** and **Gemini 1.5 Flash**. The system autonomously diagnoses and repairs common infrastructure failures using a structured multi-agent state machine.
+An intelligent Site Reliability Engineering (SRE) agent built with **LangGraph** and **Gemini 3 Flash**. The system autonomously diagnoses and repairs common infrastructure failures using a structured multi-agent state machine.
 
 ## 🏗️ Architecture: The "State Machine" Approach
 Unlike standard ReAct agents, this system uses a **StateGraph** to enforce deterministic logic and safety:
